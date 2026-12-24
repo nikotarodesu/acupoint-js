@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Acupoint JS | Terminology Explorer</title>
+  <style>
+  :root{color-scheme:light;--ink:#162d30;--muted:#52676b;--bg:#f5f7f6;--line:#d8e1de;--accent:#076f65}
+  *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 system-ui,-apple-system,sans-serif}
+  main{max-width:1000px;margin:0 auto;padding:40px 20px}header{border-bottom:1px solid var(--line);padding-bottom:24px;margin-bottom:24px}
+  h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.04em;line-height:1.05;margin:0}p{color:var(--muted);margin:10px 0}
+  .controls{display:grid;grid-template-columns:2fr 1fr;gap:16px}
+  label{display:block;font-weight:600}input,select{display:block;width:100%;padding:12px;border:1px solid #829993;border-radius:6px;background:white;color:var(--ink);font:inherit;margin-top:5px}input:focus,select:focus{outline:3px solid #8bddcc;outline-offset:2px}
+  .stats{margin:18px 0 8px;color:var(--muted)}.results{background:white;border:1px solid var(--line);border-radius:8px;overflow:auto}
+  table{width:100%;border-collapse:collapse;min-width:480px}th,td{text-align:left;padding:10px 13px;border-bottom:1px solid var(--line)}th{background:#e8f0ee;color:#2f4949;font-size:13px}td:first-child{font-family:ui-monospace,monospace;font-weight:bold;color:var(--accent)}tr:last-child td{border:0}
+  .notice{font-size:13px;margin-top:20px}@media(max-width:520px){main{padding:24px 14px}.controls{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<main>
+  <header><h1>Acupoint JS</h1><p>経穴コード・名称検索 / Acupuncture nomenclature explorer</p></header>
+  <div class="controls">
+    <label>検索 / Search<input id="query" placeholder="LI4 / 合谷 / ごうこく / Hegu" autocomplete="off"></label>
+    <label>経脈 / Meridian<select id="meridian"><option value="">すべて / All</option></select></label>
+  </div>
+  <div class="stats" id="status" role="status" aria-live="polite">Loading…</div>
+  <div class="results"><table><thead><tr><th scope="col">Code</th><th scope="col">日本語名</th><th scope="col">かな</th><th scope="col">Pinyin</th></tr></thead><tbody id="results"></tbody></table></div>
+  <p class="notice">Terminology only. 取穴・診断・治療のためのツールではありません。</p>
+  <noscript>JavaScript is required for interactive search.</noscript>
+</main>
+<script type="module">
+import { meridians, listPoints, search } from '../src/index.js';
+const q=document.querySelector('#query'), m=document.querySelector('#meridian'), body=document.querySelector('#results'), status=document.querySelector('#status');
+for(const channel of meridians){const o=document.createElement('option');o.value=channel.code;o.textContent=channel.code+' · '+channel.nameJa+' / '+channel.nameEn;m.append(o)}
+function refresh(){
+  const opts=m.value?{meridian:m.value}:{};
+  const hits=q.value.trim()?search(q.value,opts):listPoints(opts);
+  status.textContent=hits.length+' results / '+hits.length+'件';
+  const fragment=document.createDocumentFragment();
+  for(const point of hits){const row=document.createElement('tr');for(const s of [point.code,point.nameJa,point.kana,point.pinyin]){const cell=document.createElement('td');cell.textContent=s;row.append(cell)}fragment.append(row)}
+  if(!hits.length){const row=document.createElement('tr'),cell=document.createElement('td');cell.colSpan=4;cell.textContent='一致する経穴がありません / No matching point';row.append(cell);fragment.append(row)}
+  body.replaceChildren(fragment);
+}
+q.addEventListener('input',refresh);m.addEventListener('change',refresh);refresh();
+</script>
+</body>
+</html>

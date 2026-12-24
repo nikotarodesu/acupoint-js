@@ -1,0 +1,2890 @@
+[
+  {
+    "code": "LU1",
+    "meridian": "LU",
+    "number": 1,
+    "nameJa": "中府",
+    "kana": "ちゅうふ",
+    "pinyin": "Zhongfu"
+  },
+  {
+    "code": "LU2",
+    "meridian": "LU",
+    "number": 2,
+    "nameJa": "雲門",
+    "kana": "うんもん",
+    "pinyin": "Yunmen"
+  },
+  {
+    "code": "LU3",
+    "meridian": "LU",
+    "number": 3,
+    "nameJa": "天府",
+    "kana": "てんぷ",
+    "pinyin": "Tianfu"
+  },
+  {
+    "code": "LU4",
+    "meridian": "LU",
+    "number": 4,
+    "nameJa": "侠白",
+    "kana": "きょうはく",
+    "pinyin": "Xiabai"
+  },
+  {
+    "code": "LU5",
+    "meridian": "LU",
+    "number": 5,
+    "nameJa": "尺沢",
+    "kana": "しゃくたく",
+    "pinyin": "Chize"
+  },
+  {
+    "code": "LU6",
+    "meridian": "LU",
+    "number": 6,
+    "nameJa": "孔最",
+    "kana": "こうさい",
+    "pinyin": "Kongzui"
+  },
+  {
+    "code": "LU7",
+    "meridian": "LU",
+    "number": 7,
+    "nameJa": "列缺",
+    "kana": "れっけつ",
+    "pinyin": "Lieque"
+  },
+  {
+    "code": "LU8",
+    "meridian": "LU",
+    "number": 8,
+    "nameJa": "経渠",
+    "kana": "けいきょ",
+    "pinyin": "Jingqu"
+  },
+  {
+    "code": "LU9",
+    "meridian": "LU",
+    "number": 9,
+    "nameJa": "太淵",
+    "kana": "たいえん",
+    "pinyin": "Taiyuan"
+  },
+  {
+    "code": "LU10",
+    "meridian": "LU",
+    "number": 10,
+    "nameJa": "魚際",
+    "kana": "ぎょさい",
+    "pinyin": "Yuji"
+  },
+  {
+    "code": "LU11",
+    "meridian": "LU",
+    "number": 11,
+    "nameJa": "少商",
+    "kana": "しょうしょう",
+    "pinyin": "Shaoshang"
+  },
+  {
+    "code": "LI1",
+    "meridian": "LI",
+    "number": 1,
+    "nameJa": "商陽",
+    "kana": "しょうよう",
+    "pinyin": "Shangyang"
+  },
+  {
+    "code": "LI2",
+    "meridian": "LI",
+    "number": 2,
+    "nameJa": "二間",
+    "kana": "じかん",
+    "pinyin": "Erjian"
+  },
+  {
+    "code": "LI3",
+    "meridian": "LI",
+    "number": 3,
+    "nameJa": "三間",
+    "kana": "さんかん",
+    "pinyin": "Sanjian"
+  },
+  {
+    "code": "LI4",
+    "meridian": "LI",
+    "number": 4,
+    "nameJa": "合谷",
+    "kana": "ごうこく",
+    "pinyin": "Hegu"
+  },
+  {
+    "code": "LI5",
+    "meridian": "LI",
+    "number": 5,
+    "nameJa": "陽渓",
+    "kana": "ようけい",
+    "pinyin": "Yangxi"
+  },
+  {
+    "code": "LI6",
+    "meridian": "LI",
+    "number": 6,
+    "nameJa": "偏歴",
+    "kana": "へんれき",
+    "pinyin": "Pianli"
+  },
+  {
+    "code": "LI7",
+    "meridian": "LI",
+    "number": 7,
+    "nameJa": "温溜",
+    "kana": "おんる",
+    "pinyin": "Wenliu"
+  },
+  {
+    "code": "LI8",
+    "meridian": "LI",
+    "number": 8,
+    "nameJa": "下廉",
+    "kana": "げれん",
+    "pinyin": "Xialian"
+  },
+  {
+    "code": "LI9",
+    "meridian": "LI",
+    "number": 9,
+    "nameJa": "上廉",
+    "kana": "じょうれん",
+    "pinyin": "Shanglian"
+  },
+  {
+    "code": "LI10",
+    "meridian": "LI",
+    "number": 10,
+    "nameJa": "手三里",
+    "kana": "てさんり",
+    "pinyin": "Shousanli"
+  },
+  {
+    "code": "LI11",
+    "meridian": "LI",
+    "number": 11,
+    "nameJa": "曲池",
+    "kana": "きょくち",
+    "pinyin": "Quchi"
+  },
+  {
+    "code": "LI12",
+    "meridian": "LI",
+    "number": 12,
+    "nameJa": "肘髎",
+    "kana": "ちゅうりょう",
+    "pinyin": "Zhouliao"
+  },
+  {
+    "code": "LI13",
+    "meridian": "LI",
+    "number": 13,
+    "nameJa": "手五里",
+    "kana": "てごり",
+    "pinyin": "Shouwuli"
+  },
+  {
+    "code": "LI14",
+    "meridian": "LI",
+    "number": 14,
+    "nameJa": "臂臑",
+    "kana": "ひじゅ",
+    "pinyin": "Binao"
+  },
+  {
+    "code": "LI15",
+    "meridian": "LI",
+    "number": 15,
+    "nameJa": "肩髃",
+    "kana": "けんぐう",
+    "pinyin": "Jianyu"
+  },
+  {
+    "code": "LI16",
+    "meridian": "LI",
+    "number": 16,
+    "nameJa": "巨骨",
+    "kana": "ここつ",
+    "pinyin": "Jugu"
+  },
+  {
+    "code": "LI17",
+    "meridian": "LI",
+    "number": 17,
+    "nameJa": "天鼎",
+    "kana": "てんてい",
+    "pinyin": "Tianding"
+  },
+  {
+    "code": "LI18",
+    "meridian": "LI",
+    "number": 18,
+    "nameJa": "扶突",
+    "kana": "ふとつ",
+    "pinyin": "Futu"
+  },
+  {
+    "code": "LI19",
+    "meridian": "LI",
+    "number": 19,
+    "nameJa": "口禾髎",
+    "kana": "こうかりょう",
+    "pinyin": "Kouheliao"
+  },
+  {
+    "code": "LI20",
+    "meridian": "LI",
+    "number": 20,
+    "nameJa": "迎香",
+    "kana": "げいこう",
+    "pinyin": "Yingxiang"
+  },
+  {
+    "code": "ST1",
+    "meridian": "ST",
+    "number": 1,
+    "nameJa": "承泣",
+    "kana": "しょうきゅう",
+    "pinyin": "Chengqi"
+  },
+  {
+    "code": "ST2",
+    "meridian": "ST",
+    "number": 2,
+    "nameJa": "四白",
+    "kana": "しはく",
+    "pinyin": "Sibai"
+  },
+  {
+    "code": "ST3",
+    "meridian": "ST",
+    "number": 3,
+    "nameJa": "巨髎",
+    "kana": "こりょう",
+    "pinyin": "Juliao"
+  },
+  {
+    "code": "ST4",
+    "meridian": "ST",
+    "number": 4,
+    "nameJa": "地倉",
+    "kana": "ちそう",
+    "pinyin": "Dicang"
+  },
+  {
+    "code": "ST5",
+    "meridian": "ST",
+    "number": 5,
+    "nameJa": "大迎",
+    "kana": "だいげい",
+    "pinyin": "Daying"
+  },
+  {
+    "code": "ST6",
+    "meridian": "ST",
+    "number": 6,
+    "nameJa": "頬車",
+    "kana": "きょうしゃ",
+    "pinyin": "Jiache"
+  },
+  {
+    "code": "ST7",
+    "meridian": "ST",
+    "number": 7,
+    "nameJa": "下関",
+    "kana": "げかん",
+    "pinyin": "Xiaguan"
+  },
+  {
+    "code": "ST8",
+    "meridian": "ST",
+    "number": 8,
+    "nameJa": "頭維",
+    "kana": "ずい",
+    "pinyin": "Touwei"
+  },
+  {
+    "code": "ST9",
+    "meridian": "ST",
+    "number": 9,
+    "nameJa": "人迎",
+    "kana": "じんげい",
+    "pinyin": "Renying"
+  },
+  {
+    "code": "ST10",
+    "meridian": "ST",
+    "number": 10,
+    "nameJa": "水突",
+    "kana": "すいとつ",
+    "pinyin": "Shuitu"
+  },
+  {
+    "code": "ST11",
+    "meridian": "ST",
+    "number": 11,
+    "nameJa": "気舎",
+    "kana": "きしゃ",
+    "pinyin": "Qishe"
+  },
+  {
+    "code": "ST12",
+    "meridian": "ST",
+    "number": 12,
+    "nameJa": "缺盆",
+    "kana": "けつぼん",
+    "pinyin": "Quepen"
+  },
+  {
+    "code": "ST13",
+    "meridian": "ST",
+    "number": 13,
+    "nameJa": "気戸",
+    "kana": "きこ",
+    "pinyin": "Qihu"
+  },
+  {
+    "code": "ST14",
+    "meridian": "ST",
+    "number": 14,
+    "nameJa": "庫房",
+    "kana": "こぼう",
+    "pinyin": "Kufang"
+  },
+  {
+    "code": "ST15",
+    "meridian": "ST",
+    "number": 15,
+    "nameJa": "屋翳",
+    "kana": "おくえい",
+    "pinyin": "Wuyi"
+  },
+  {
+    "code": "ST16",
+    "meridian": "ST",
+    "number": 16,
+    "nameJa": "膺窓",
+    "kana": "ようそう",
+    "pinyin": "Yingchuang"
+  },
+  {
+    "code": "ST17",
+    "meridian": "ST",
+    "number": 17,
+    "nameJa": "乳中",
+    "kana": "にゅうちゅう",
+    "pinyin": "Ruzhong"
+  },
+  {
+    "code": "ST18",
+    "meridian": "ST",
+    "number": 18,
+    "nameJa": "乳根",
+    "kana": "にゅうこん",
+    "pinyin": "Rugen"
+  },
+  {
+    "code": "ST19",
+    "meridian": "ST",
+    "number": 19,
+    "nameJa": "不容",
+    "kana": "ふよう",
+    "pinyin": "Burong"
+  },
+  {
+    "code": "ST20",
+    "meridian": "ST",
+    "number": 20,
+    "nameJa": "承満",
+    "kana": "しょうまん",
+    "pinyin": "Chengman"
+  },
+  {
+    "code": "ST21",
+    "meridian": "ST",
+    "number": 21,
+    "nameJa": "梁門",
+    "kana": "りょうもん",
+    "pinyin": "Liangmen"
+  },
+  {
+    "code": "ST22",
+    "meridian": "ST",
+    "number": 22,
+    "nameJa": "関門",
+    "kana": "かんもん",
+    "pinyin": "Guanmen"
+  },
+  {
+    "code": "ST23",
+    "meridian": "ST",
+    "number": 23,
+    "nameJa": "太乙",
+    "kana": "たいいつ",
+    "pinyin": "Taiyi"
+  },
+  {
+    "code": "ST24",
+    "meridian": "ST",
+    "number": 24,
+    "nameJa": "滑肉門",
+    "kana": "かつにくもん",
+    "pinyin": "Huaroumen"
+  },
+  {
+    "code": "ST25",
+    "meridian": "ST",
+    "number": 25,
+    "nameJa": "天枢",
+    "kana": "てんすう",
+    "pinyin": "Tianshu"
+  },
+  {
+    "code": "ST26",
+    "meridian": "ST",
+    "number": 26,
+    "nameJa": "外陵",
+    "kana": "がいりょう",
+    "pinyin": "Wailing"
+  },
+  {
+    "code": "ST27",
+    "meridian": "ST",
+    "number": 27,
+    "nameJa": "大巨",
+    "kana": "だいこ",
+    "pinyin": "Daju"
+  },
+  {
+    "code": "ST28",
+    "meridian": "ST",
+    "number": 28,
+    "nameJa": "水道",
+    "kana": "すいどう",
+    "pinyin": "Shuidao"
+  },
+  {
+    "code": "ST29",
+    "meridian": "ST",
+    "number": 29,
+    "nameJa": "帰来",
+    "kana": "きらい",
+    "pinyin": "Guilai"
+  },
+  {
+    "code": "ST30",
+    "meridian": "ST",
+    "number": 30,
+    "nameJa": "気衝",
+    "kana": "きしょう",
+    "pinyin": "Qichong"
+  },
+  {
+    "code": "ST31",
+    "meridian": "ST",
+    "number": 31,
+    "nameJa": "髀関",
+    "kana": "ひかん",
+    "pinyin": "Biguan"
+  },
+  {
+    "code": "ST32",
+    "meridian": "ST",
+    "number": 32,
+    "nameJa": "伏兎",
+    "kana": "ふくと",
+    "pinyin": "Futu"
+  },
+  {
+    "code": "ST33",
+    "meridian": "ST",
+    "number": 33,
+    "nameJa": "陰市",
+    "kana": "いんし",
+    "pinyin": "Yinshi"
+  },
+  {
+    "code": "ST34",
+    "meridian": "ST",
+    "number": 34,
+    "nameJa": "梁丘",
+    "kana": "りょうきゅう",
+    "pinyin": "Liangqiu"
+  },
+  {
+    "code": "ST35",
+    "meridian": "ST",
+    "number": 35,
+    "nameJa": "犢鼻",
+    "kana": "とくび",
+    "pinyin": "Dubi"
+  },
+  {
+    "code": "ST36",
+    "meridian": "ST",
+    "number": 36,
+    "nameJa": "足三里",
+    "kana": "あしさんり",
+    "pinyin": "Zusanli"
+  },
+  {
+    "code": "ST37",
+    "meridian": "ST",
+    "number": 37,
+    "nameJa": "上巨虚",
+    "kana": "じょうこきょ",
+    "pinyin": "Shangjuxu"
+  },
+  {
+    "code": "ST38",
+    "meridian": "ST",
+    "number": 38,
+    "nameJa": "条口",
+    "kana": "じょうこう",
+    "pinyin": "Tiaokou"
+  },
+  {
+    "code": "ST39",
+    "meridian": "ST",
+    "number": 39,
+    "nameJa": "下巨虚",
+    "kana": "げこきょ",
+    "pinyin": "Xiajuxu"
+  },
+  {
+    "code": "ST40",
+    "meridian": "ST",
+    "number": 40,
+    "nameJa": "豊隆",
+    "kana": "ほうりゅう",
+    "pinyin": "Fenglong"
+  },
+  {
+    "code": "ST41",
+    "meridian": "ST",
+    "number": 41,
+    "nameJa": "解渓",
+    "kana": "かいけい",
+    "pinyin": "Jiexi"
+  },
+  {
+    "code": "ST42",
+    "meridian": "ST",
+    "number": 42,
+    "nameJa": "衝陽",
+    "kana": "しょうよう",
+    "pinyin": "Chongyang"
+  },
+  {
+    "code": "ST43",
+    "meridian": "ST",
+    "number": 43,
+    "nameJa": "陥谷",
+    "kana": "かんこく",
+    "pinyin": "Xiangu"
+  },
+  {
+    "code": "ST44",
+    "meridian": "ST",
+    "number": 44,
+    "nameJa": "内庭",
+    "kana": "ないてい",
+    "pinyin": "Neiting"
+  },
+  {
+    "code": "ST45",
+    "meridian": "ST",
+    "number": 45,
+    "nameJa": "厲兌",
+    "kana": "れいだ",
+    "pinyin": "Lidui"
+  },
+  {
+    "code": "SP1",
+    "meridian": "SP",
+    "number": 1,
+    "nameJa": "隠白",
+    "kana": "いんぱく",
+    "pinyin": "Yinbai"
+  },
+  {
+    "code": "SP2",
+    "meridian": "SP",
+    "number": 2,
+    "nameJa": "大都",
+    "kana": "だいと",
+    "pinyin": "Dadu"
+  },
+  {
+    "code": "SP3",
+    "meridian": "SP",
+    "number": 3,
+    "nameJa": "太白",
+    "kana": "たいはく",
+    "pinyin": "Taibai"
+  },
+  {
+    "code": "SP4",
+    "meridian": "SP",
+    "number": 4,
+    "nameJa": "公孫",
+    "kana": "こうそん",
+    "pinyin": "Gongsun"
+  },
+  {
+    "code": "SP5",
+    "meridian": "SP",
+    "number": 5,
+    "nameJa": "商丘",
+    "kana": "しょうきゅう",
+    "pinyin": "Shangqiu"
+  },
+  {
+    "code": "SP6",
+    "meridian": "SP",
+    "number": 6,
+    "nameJa": "三陰交",
+    "kana": "さんいんこう",
+    "pinyin": "Sanyinjiao"
+  },
+  {
+    "code": "SP7",
+    "meridian": "SP",
+    "number": 7,
+    "nameJa": "漏谷",
+    "kana": "ろうこく",
+    "pinyin": "Lougu"
+  },
+  {
+    "code": "SP8",
+    "meridian": "SP",
+    "number": 8,
+    "nameJa": "地機",
+    "kana": "ちき",
+    "pinyin": "Diji"
+  },
+  {
+    "code": "SP9",
+    "meridian": "SP",
+    "number": 9,
+    "nameJa": "陰陵泉",
+    "kana": "いんりょうせん",
+    "pinyin": "Yinlingquan"
+  },
+  {
+    "code": "SP10",
+    "meridian": "SP",
+    "number": 10,
+    "nameJa": "血海",
+    "kana": "けっかい",
+    "pinyin": "Xuehai"
+  },
+  {
+    "code": "SP11",
+    "meridian": "SP",
+    "number": 11,
+    "nameJa": "箕門",
+    "kana": "きもん",
+    "pinyin": "Jimen"
+  },
+  {
+    "code": "SP12",
+    "meridian": "SP",
+    "number": 12,
+    "nameJa": "衝門",
+    "kana": "しょうもん",
+    "pinyin": "Chongmen"
+  },
+  {
+    "code": "SP13",
+    "meridian": "SP",
+    "number": 13,
+    "nameJa": "府舎",
+    "kana": "ふしゃ",
+    "pinyin": "Fushe"
+  },
+  {
+    "code": "SP14",
+    "meridian": "SP",
+    "number": 14,
+    "nameJa": "腹結",
+    "kana": "ふっけつ",
+    "pinyin": "Fujie"
+  },
+  {
+    "code": "SP15",
+    "meridian": "SP",
+    "number": 15,
+    "nameJa": "大横",
+    "kana": "だいおう",
+    "pinyin": "Daheng"
+  },
+  {
+    "code": "SP16",
+    "meridian": "SP",
+    "number": 16,
+    "nameJa": "腹哀",
+    "kana": "ふくあい",
+    "pinyin": "Fu'ai"
+  },
+  {
+    "code": "SP17",
+    "meridian": "SP",
+    "number": 17,
+    "nameJa": "食竇",
+    "kana": "しょくとう",
+    "pinyin": "Shidou"
+  },
+  {
+    "code": "SP18",
+    "meridian": "SP",
+    "number": 18,
+    "nameJa": "天渓",
+    "kana": "てんけい",
+    "pinyin": "Tianxi"
+  },
+  {
+    "code": "SP19",
+    "meridian": "SP",
+    "number": 19,
+    "nameJa": "胸郷",
+    "kana": "きょうきょう",
+    "pinyin": "Xiongxiang"
+  },
+  {
+    "code": "SP20",
+    "meridian": "SP",
+    "number": 20,
+    "nameJa": "周栄",
+    "kana": "しゅうえい",
+    "pinyin": "Zhourong"
+  },
+  {
+    "code": "SP21",
+    "meridian": "SP",
+    "number": 21,
+    "nameJa": "大包",
+    "kana": "だいほう",
+    "pinyin": "Dabao"
+  },
+  {
+    "code": "HT1",
+    "meridian": "HT",
+    "number": 1,
+    "nameJa": "極泉",
+    "kana": "きょくせん",
+    "pinyin": "Jiquan"
+  },
+  {
+    "code": "HT2",
+    "meridian": "HT",
+    "number": 2,
+    "nameJa": "青霊",
+    "kana": "せいれい",
+    "pinyin": "Qingling"
+  },
+  {
+    "code": "HT3",
+    "meridian": "HT",
+    "number": 3,
+    "nameJa": "少海",
+    "kana": "しょうかい",
+    "pinyin": "Shaohai"
+  },
+  {
+    "code": "HT4",
+    "meridian": "HT",
+    "number": 4,
+    "nameJa": "霊道",
+    "kana": "れいどう",
+    "pinyin": "Lingdao"
+  },
+  {
+    "code": "HT5",
+    "meridian": "HT",
+    "number": 5,
+    "nameJa": "通里",
+    "kana": "つうり",
+    "pinyin": "Tongli"
+  },
+  {
+    "code": "HT6",
+    "meridian": "HT",
+    "number": 6,
+    "nameJa": "陰郄",
+    "kana": "いんげき",
+    "pinyin": "Yinxi"
+  },
+  {
+    "code": "HT7",
+    "meridian": "HT",
+    "number": 7,
+    "nameJa": "神門",
+    "kana": "しんもん",
+    "pinyin": "Shenmen"
+  },
+  {
+    "code": "HT8",
+    "meridian": "HT",
+    "number": 8,
+    "nameJa": "少府",
+    "kana": "しょうふ",
+    "pinyin": "Shaofu"
+  },
+  {
+    "code": "HT9",
+    "meridian": "HT",
+    "number": 9,
+    "nameJa": "少衝",
+    "kana": "しょうしょう",
+    "pinyin": "Shaochong"
+  },
+  {
+    "code": "SI1",
+    "meridian": "SI",
+    "number": 1,
+    "nameJa": "少沢",
+    "kana": "しょうたく",
+    "pinyin": "Shaoze"
+  },
+  {
+    "code": "SI2",
+    "meridian": "SI",
+    "number": 2,
+    "nameJa": "前谷",
+    "kana": "ぜんこく",
+    "pinyin": "Qiangu"
+  },
+  {
+    "code": "SI3",
+    "meridian": "SI",
+    "number": 3,
+    "nameJa": "後渓",
+    "kana": "こうけい",
+    "pinyin": "Houxi"
+  },
+  {
+    "code": "SI4",
+    "meridian": "SI",
+    "number": 4,
+    "nameJa": "腕骨",
+    "kana": "わんこつ",
+    "pinyin": "Wangu"
+  },
+  {
+    "code": "SI5",
+    "meridian": "SI",
+    "number": 5,
+    "nameJa": "陽谷",
+    "kana": "ようこく",
+    "pinyin": "Yanggu"
+  },
+  {
+    "code": "SI6",
+    "meridian": "SI",
+    "number": 6,
+    "nameJa": "養老",
+    "kana": "ようろう",
+    "pinyin": "Yanglao"
+  },
+  {
+    "code": "SI7",
+    "meridian": "SI",
+    "number": 7,
+    "nameJa": "支正",
+    "kana": "しせい",
+    "pinyin": "Zhizheng"
+  },
+  {
+    "code": "SI8",
+    "meridian": "SI",
+    "number": 8,
+    "nameJa": "小海",
+    "kana": "しょうかい",
+    "pinyin": "Xiaohai"
+  },
+  {
+    "code": "SI9",
+    "meridian": "SI",
+    "number": 9,
+    "nameJa": "肩貞",
+    "kana": "けんてい",
+    "pinyin": "Jianzhen"
+  },
+  {
+    "code": "SI10",
+    "meridian": "SI",
+    "number": 10,
+    "nameJa": "臑兪",
+    "kana": "じゅゆ",
+    "pinyin": "Naoshu"
+  },
+  {
+    "code": "SI11",
+    "meridian": "SI",
+    "number": 11,
+    "nameJa": "天宗",
+    "kana": "てんそう",
+    "pinyin": "Tianzong"
+  },
+  {
+    "code": "SI12",
+    "meridian": "SI",
+    "number": 12,
+    "nameJa": "秉風",
+    "kana": "へいふう",
+    "pinyin": "Bingfeng"
+  },
+  {
+    "code": "SI13",
+    "meridian": "SI",
+    "number": 13,
+    "nameJa": "曲垣",
+    "kana": "きょくえん",
+    "pinyin": "Quyuan"
+  },
+  {
+    "code": "SI14",
+    "meridian": "SI",
+    "number": 14,
+    "nameJa": "肩外兪",
+    "kana": "けんがいゆ",
+    "pinyin": "Jianwaishu"
+  },
+  {
+    "code": "SI15",
+    "meridian": "SI",
+    "number": 15,
+    "nameJa": "肩中兪",
+    "kana": "けんちゅうゆ",
+    "pinyin": "Jianzhongshu"
+  },
+  {
+    "code": "SI16",
+    "meridian": "SI",
+    "number": 16,
+    "nameJa": "天窓",
+    "kana": "てんそう",
+    "pinyin": "Tianchuang"
+  },
+  {
+    "code": "SI17",
+    "meridian": "SI",
+    "number": 17,
+    "nameJa": "天容",
+    "kana": "てんよう",
+    "pinyin": "Tianrong"
+  },
+  {
+    "code": "SI18",
+    "meridian": "SI",
+    "number": 18,
+    "nameJa": "顴髎",
+    "kana": "けんりょう",
+    "pinyin": "Quanliao"
+  },
+  {
+    "code": "SI19",
+    "meridian": "SI",
+    "number": 19,
+    "nameJa": "聴宮",
+    "kana": "ちょうきゅう",
+    "pinyin": "Tinggong"
+  },
+  {
+    "code": "BL1",
+    "meridian": "BL",
+    "number": 1,
+    "nameJa": "睛明",
+    "kana": "せいめい",
+    "pinyin": "Jingming"
+  },
+  {
+    "code": "BL2",
+    "meridian": "BL",
+    "number": 2,
+    "nameJa": "攅竹",
+    "kana": "さんちく",
+    "pinyin": "Cuanzhu"
+  },
+  {
+    "code": "BL3",
+    "meridian": "BL",
+    "number": 3,
+    "nameJa": "眉衝",
+    "kana": "びしょう",
+    "pinyin": "Meichong"
+  },
+  {
+    "code": "BL4",
+    "meridian": "BL",
+    "number": 4,
+    "nameJa": "曲差",
+    "kana": "きょくさ",
+    "pinyin": "Qucha"
+  },
+  {
+    "code": "BL5",
+    "meridian": "BL",
+    "number": 5,
+    "nameJa": "五処",
+    "kana": "ごしょ",
+    "pinyin": "Wuchu"
+  },
+  {
+    "code": "BL6",
+    "meridian": "BL",
+    "number": 6,
+    "nameJa": "承光",
+    "kana": "しょうこう",
+    "pinyin": "Chengguang"
+  },
+  {
+    "code": "BL7",
+    "meridian": "BL",
+    "number": 7,
+    "nameJa": "通天",
+    "kana": "つうてん",
+    "pinyin": "Tongtian"
+  },
+  {
+    "code": "BL8",
+    "meridian": "BL",
+    "number": 8,
+    "nameJa": "絡却",
+    "kana": "らくきゃく",
+    "pinyin": "Luoque"
+  },
+  {
+    "code": "BL9",
+    "meridian": "BL",
+    "number": 9,
+    "nameJa": "玉枕",
+    "kana": "ぎょくちん",
+    "pinyin": "Yuzhen"
+  },
+  {
+    "code": "BL10",
+    "meridian": "BL",
+    "number": 10,
+    "nameJa": "天柱",
+    "kana": "てんちゅう",
+    "pinyin": "Tianzhu"
+  },
+  {
+    "code": "BL11",
+    "meridian": "BL",
+    "number": 11,
+    "nameJa": "大杼",
+    "kana": "だいじょ",
+    "pinyin": "Dazhu"
+  },
+  {
+    "code": "BL12",
+    "meridian": "BL",
+    "number": 12,
+    "nameJa": "風門",
+    "kana": "ふうもん",
+    "pinyin": "Fengmen"
+  },
+  {
+    "code": "BL13",
+    "meridian": "BL",
+    "number": 13,
+    "nameJa": "肺兪",
+    "kana": "はいゆ",
+    "pinyin": "Feishu"
+  },
+  {
+    "code": "BL14",
+    "meridian": "BL",
+    "number": 14,
+    "nameJa": "厥陰兪",
+    "kana": "けついんゆ",
+    "pinyin": "Jueyinshu"
+  },
+  {
+    "code": "BL15",
+    "meridian": "BL",
+    "number": 15,
+    "nameJa": "心兪",
+    "kana": "しんゆ",
+    "pinyin": "Xinshu"
+  },
+  {
+    "code": "BL16",
+    "meridian": "BL",
+    "number": 16,
+    "nameJa": "督兪",
+    "kana": "とくゆ",
+    "pinyin": "Dushu"
+  },
+  {
+    "code": "BL17",
+    "meridian": "BL",
+    "number": 17,
+    "nameJa": "膈兪",
+    "kana": "かくゆ",
+    "pinyin": "Geshu"
+  },
+  {
+    "code": "BL18",
+    "meridian": "BL",
+    "number": 18,
+    "nameJa": "肝兪",
+    "kana": "かんゆ",
+    "pinyin": "Ganshu"
+  },
+  {
+    "code": "BL19",
+    "meridian": "BL",
+    "number": 19,
+    "nameJa": "胆兪",
+    "kana": "たんゆ",
+    "pinyin": "Danshu"
+  },
+  {
+    "code": "BL20",
+    "meridian": "BL",
+    "number": 20,
+    "nameJa": "脾兪",
+    "kana": "ひゆ",
+    "pinyin": "Pishu"
+  },
+  {
+    "code": "BL21",
+    "meridian": "BL",
+    "number": 21,
+    "nameJa": "胃兪",
+    "kana": "いゆ",
+    "pinyin": "Weishu"
+  },
+  {
+    "code": "BL22",
+    "meridian": "BL",
+    "number": 22,
+    "nameJa": "三焦兪",
+    "kana": "さんしょうゆ",
+    "pinyin": "Sanjiaoshu"
+  },
+  {
+    "code": "BL23",
+    "meridian": "BL",
+    "number": 23,
+    "nameJa": "腎兪",
+    "kana": "じんゆ",
+    "pinyin": "Shenshu"
+  },
+  {
+    "code": "BL24",
+    "meridian": "BL",
+    "number": 24,
+    "nameJa": "気海兪",
+    "kana": "きかいゆ",
+    "pinyin": "Qihaishu"
+  },
+  {
+    "code": "BL25",
+    "meridian": "BL",
+    "number": 25,
+    "nameJa": "大腸兪",
+    "kana": "だいちょうゆ",
+    "pinyin": "Dachangshu"
+  },
+  {
+    "code": "BL26",
+    "meridian": "BL",
+    "number": 26,
+    "nameJa": "関元兪",
+    "kana": "かんげんゆ",
+    "pinyin": "Guanyuanshu"
+  },
+  {
+    "code": "BL27",
+    "meridian": "BL",
+    "number": 27,
+    "nameJa": "小腸兪",
+    "kana": "しょうちょうゆ",
+    "pinyin": "Xiaochangshu"
+  },
+  {
+    "code": "BL28",
+    "meridian": "BL",
+    "number": 28,
+    "nameJa": "膀胱兪",
+    "kana": "ぼうこうゆ",
+    "pinyin": "Pangguangshu"
+  },
+  {
+    "code": "BL29",
+    "meridian": "BL",
+    "number": 29,
+    "nameJa": "中膂兪",
+    "kana": "ちゅうりょゆ",
+    "pinyin": "Zhonglushu"
+  },
+  {
+    "code": "BL30",
+    "meridian": "BL",
+    "number": 30,
+    "nameJa": "白環兪",
+    "kana": "はっかんゆ",
+    "pinyin": "Baihuanshu"
+  },
+  {
+    "code": "BL31",
+    "meridian": "BL",
+    "number": 31,
+    "nameJa": "上髎",
+    "kana": "じょうりょう",
+    "pinyin": "Shangliao"
+  },
+  {
+    "code": "BL32",
+    "meridian": "BL",
+    "number": 32,
+    "nameJa": "次髎",
+    "kana": "じりょう",
+    "pinyin": "Ciliao"
+  },
+  {
+    "code": "BL33",
+    "meridian": "BL",
+    "number": 33,
+    "nameJa": "中髎",
+    "kana": "ちゅうりょう",
+    "pinyin": "Zhongliao"
+  },
+  {
+    "code": "BL34",
+    "meridian": "BL",
+    "number": 34,
+    "nameJa": "下髎",
+    "kana": "げりょう",
+    "pinyin": "Xialiao"
+  },
+  {
+    "code": "BL35",
+    "meridian": "BL",
+    "number": 35,
+    "nameJa": "会陽",
+    "kana": "えよう",
+    "pinyin": "Huiyang"
+  },
+  {
+    "code": "BL36",
+    "meridian": "BL",
+    "number": 36,
+    "nameJa": "承扶",
+    "kana": "しょうふ",
+    "pinyin": "Chengfu"
+  },
+  {
+    "code": "BL37",
+    "meridian": "BL",
+    "number": 37,
+    "nameJa": "殷門",
+    "kana": "いんもん",
+    "pinyin": "Yinmen"
+  },
+  {
+    "code": "BL38",
+    "meridian": "BL",
+    "number": 38,
+    "nameJa": "浮郄",
+    "kana": "ふげき",
+    "pinyin": "Fuxi"
+  },
+  {
+    "code": "BL39",
+    "meridian": "BL",
+    "number": 39,
+    "nameJa": "委陽",
+    "kana": "いよう",
+    "pinyin": "Weiyang"
+  },
+  {
+    "code": "BL40",
+    "meridian": "BL",
+    "number": 40,
+    "nameJa": "委中",
+    "kana": "いちゅう",
+    "pinyin": "Weizhong"
+  },
+  {
+    "code": "BL41",
+    "meridian": "BL",
+    "number": 41,
+    "nameJa": "附分",
+    "kana": "ふぶん",
+    "pinyin": "Fufen"
+  },
+  {
+    "code": "BL42",
+    "meridian": "BL",
+    "number": 42,
+    "nameJa": "魄戸",
+    "kana": "はくこ",
+    "pinyin": "Pohu"
+  },
+  {
+    "code": "BL43",
+    "meridian": "BL",
+    "number": 43,
+    "nameJa": "膏肓",
+    "kana": "こうこう",
+    "pinyin": "Gaohuang"
+  },
+  {
+    "code": "BL44",
+    "meridian": "BL",
+    "number": 44,
+    "nameJa": "神堂",
+    "kana": "しんどう",
+    "pinyin": "Shentang"
+  },
+  {
+    "code": "BL45",
+    "meridian": "BL",
+    "number": 45,
+    "nameJa": "譩譆",
+    "kana": "いき",
+    "pinyin": "Yixi"
+  },
+  {
+    "code": "BL46",
+    "meridian": "BL",
+    "number": 46,
+    "nameJa": "膈関",
+    "kana": "かくかん",
+    "pinyin": "Geguan"
+  },
+  {
+    "code": "BL47",
+    "meridian": "BL",
+    "number": 47,
+    "nameJa": "魂門",
+    "kana": "こんもん",
+    "pinyin": "Hunmen"
+  },
+  {
+    "code": "BL48",
+    "meridian": "BL",
+    "number": 48,
+    "nameJa": "陽綱",
+    "kana": "ようこう",
+    "pinyin": "Yanggang"
+  },
+  {
+    "code": "BL49",
+    "meridian": "BL",
+    "number": 49,
+    "nameJa": "意舎",
+    "kana": "いしゃ",
+    "pinyin": "Yishe"
+  },
+  {
+    "code": "BL50",
+    "meridian": "BL",
+    "number": 50,
+    "nameJa": "胃倉",
+    "kana": "いそう",
+    "pinyin": "Weicang"
+  },
+  {
+    "code": "BL51",
+    "meridian": "BL",
+    "number": 51,
+    "nameJa": "肓門",
+    "kana": "こうもん",
+    "pinyin": "Huangmen"
+  },
+  {
+    "code": "BL52",
+    "meridian": "BL",
+    "number": 52,
+    "nameJa": "志室",
+    "kana": "ししつ",
+    "pinyin": "Zhishi"
+  },
+  {
+    "code": "BL53",
+    "meridian": "BL",
+    "number": 53,
+    "nameJa": "胞肓",
+    "kana": "ほうこう",
+    "pinyin": "Baohuang"
+  },
+  {
+    "code": "BL54",
+    "meridian": "BL",
+    "number": 54,
+    "nameJa": "秩辺",
+    "kana": "ちっぺん",
+    "pinyin": "Zhibian"
+  },
+  {
+    "code": "BL55",
+    "meridian": "BL",
+    "number": 55,
+    "nameJa": "合陽",
+    "kana": "ごうよう",
+    "pinyin": "Heyang"
+  },
+  {
+    "code": "BL56",
+    "meridian": "BL",
+    "number": 56,
+    "nameJa": "承筋",
+    "kana": "しょうきん",
+    "pinyin": "Chengjin"
+  },
+  {
+    "code": "BL57",
+    "meridian": "BL",
+    "number": 57,
+    "nameJa": "承山",
+    "kana": "しょうざん",
+    "pinyin": "Chengshan"
+  },
+  {
+    "code": "BL58",
+    "meridian": "BL",
+    "number": 58,
+    "nameJa": "飛揚",
+    "kana": "ひよう",
+    "pinyin": "Feiyang"
+  },
+  {
+    "code": "BL59",
+    "meridian": "BL",
+    "number": 59,
+    "nameJa": "跗陽",
+    "kana": "ふよう",
+    "pinyin": "Fuyang"
+  },
+  {
+    "code": "BL60",
+    "meridian": "BL",
+    "number": 60,
+    "nameJa": "崑崙",
+    "kana": "こんろん",
+    "pinyin": "Kunlun"
+  },
+  {
+    "code": "BL61",
+    "meridian": "BL",
+    "number": 61,
+    "nameJa": "僕参",
+    "kana": "ぼくしん",
+    "pinyin": "Pucan"
+  },
+  {
+    "code": "BL62",
+    "meridian": "BL",
+    "number": 62,
+    "nameJa": "申脈",
+    "kana": "しんみゃく",
+    "pinyin": "Shenmai"
+  },
+  {
+    "code": "BL63",
+    "meridian": "BL",
+    "number": 63,
+    "nameJa": "金門",
+    "kana": "きんもん",
+    "pinyin": "Jinmen"
+  },
+  {
+    "code": "BL64",
+    "meridian": "BL",
+    "number": 64,
+    "nameJa": "京骨",
+    "kana": "けいこつ",
+    "pinyin": "Jinggu"
+  },
+  {
+    "code": "BL65",
+    "meridian": "BL",
+    "number": 65,
+    "nameJa": "束骨",
+    "kana": "そっこつ",
+    "pinyin": "Shugu"
+  },
+  {
+    "code": "BL66",
+    "meridian": "BL",
+    "number": 66,
+    "nameJa": "足通谷",
+    "kana": "あしつうこく",
+    "pinyin": "Zutonggu"
+  },
+  {
+    "code": "BL67",
+    "meridian": "BL",
+    "number": 67,
+    "nameJa": "至陰",
+    "kana": "しいん",
+    "pinyin": "Zhiyin"
+  },
+  {
+    "code": "KI1",
+    "meridian": "KI",
+    "number": 1,
+    "nameJa": "湧泉",
+    "kana": "ゆうせん",
+    "pinyin": "Yongquan"
+  },
+  {
+    "code": "KI2",
+    "meridian": "KI",
+    "number": 2,
+    "nameJa": "然谷",
+    "kana": "ねんこく",
+    "pinyin": "Rangu"
+  },
+  {
+    "code": "KI3",
+    "meridian": "KI",
+    "number": 3,
+    "nameJa": "太谿",
+    "kana": "たいけい",
+    "pinyin": "Taixi"
+  },
+  {
+    "code": "KI4",
+    "meridian": "KI",
+    "number": 4,
+    "nameJa": "大鍾",
+    "kana": "だいしょう",
+    "pinyin": "Dazhong"
+  },
+  {
+    "code": "KI5",
+    "meridian": "KI",
+    "number": 5,
+    "nameJa": "水泉",
+    "kana": "すいせん",
+    "pinyin": "Shuiquan"
+  },
+  {
+    "code": "KI6",
+    "meridian": "KI",
+    "number": 6,
+    "nameJa": "照海",
+    "kana": "しょうかい",
+    "pinyin": "Zhaohai"
+  },
+  {
+    "code": "KI7",
+    "meridian": "KI",
+    "number": 7,
+    "nameJa": "復溜",
+    "kana": "ふくりゅう",
+    "pinyin": "Fuliu"
+  },
+  {
+    "code": "KI8",
+    "meridian": "KI",
+    "number": 8,
+    "nameJa": "交信",
+    "kana": "こうしん",
+    "pinyin": "Jiaoxin"
+  },
+  {
+    "code": "KI9",
+    "meridian": "KI",
+    "number": 9,
+    "nameJa": "築賓",
+    "kana": "ちくひん",
+    "pinyin": "Zhubin"
+  },
+  {
+    "code": "KI10",
+    "meridian": "KI",
+    "number": 10,
+    "nameJa": "陰谷",
+    "kana": "いんこく",
+    "pinyin": "Yingu"
+  },
+  {
+    "code": "KI11",
+    "meridian": "KI",
+    "number": 11,
+    "nameJa": "横骨",
+    "kana": "おうこつ",
+    "pinyin": "Henggu"
+  },
+  {
+    "code": "KI12",
+    "meridian": "KI",
+    "number": 12,
+    "nameJa": "大赫",
+    "kana": "だいかく",
+    "pinyin": "Dahe"
+  },
+  {
+    "code": "KI13",
+    "meridian": "KI",
+    "number": 13,
+    "nameJa": "気穴",
+    "kana": "きけつ",
+    "pinyin": "Qixue"
+  },
+  {
+    "code": "KI14",
+    "meridian": "KI",
+    "number": 14,
+    "nameJa": "四満",
+    "kana": "しまん",
+    "pinyin": "Siman"
+  },
+  {
+    "code": "KI15",
+    "meridian": "KI",
+    "number": 15,
+    "nameJa": "中注",
+    "kana": "ちゅうちゅう",
+    "pinyin": "Zhongzhu"
+  },
+  {
+    "code": "KI16",
+    "meridian": "KI",
+    "number": 16,
+    "nameJa": "肓兪",
+    "kana": "こうゆ",
+    "pinyin": "Huangshu"
+  },
+  {
+    "code": "KI17",
+    "meridian": "KI",
+    "number": 17,
+    "nameJa": "商曲",
+    "kana": "しょうきょく",
+    "pinyin": "Shangqu"
+  },
+  {
+    "code": "KI18",
+    "meridian": "KI",
+    "number": 18,
+    "nameJa": "石関",
+    "kana": "せきかん",
+    "pinyin": "Shiguan"
+  },
+  {
+    "code": "KI19",
+    "meridian": "KI",
+    "number": 19,
+    "nameJa": "陰都",
+    "kana": "いんと",
+    "pinyin": "Yindu"
+  },
+  {
+    "code": "KI20",
+    "meridian": "KI",
+    "number": 20,
+    "nameJa": "腹通谷",
+    "kana": "はらつうこく",
+    "pinyin": "Futonggu"
+  },
+  {
+    "code": "KI21",
+    "meridian": "KI",
+    "number": 21,
+    "nameJa": "幽門",
+    "kana": "ゆうもん",
+    "pinyin": "Youmen"
+  },
+  {
+    "code": "KI22",
+    "meridian": "KI",
+    "number": 22,
+    "nameJa": "歩廊",
+    "kana": "ほろう",
+    "pinyin": "Bulang"
+  },
+  {
+    "code": "KI23",
+    "meridian": "KI",
+    "number": 23,
+    "nameJa": "神封",
+    "kana": "しんぷう",
+    "pinyin": "Shenfeng"
+  },
+  {
+    "code": "KI24",
+    "meridian": "KI",
+    "number": 24,
+    "nameJa": "霊墟",
+    "kana": "れいきょ",
+    "pinyin": "Lingxu"
+  },
+  {
+    "code": "KI25",
+    "meridian": "KI",
+    "number": 25,
+    "nameJa": "神蔵",
+    "kana": "しんぞう",
+    "pinyin": "Shencang"
+  },
+  {
+    "code": "KI26",
+    "meridian": "KI",
+    "number": 26,
+    "nameJa": "彧中",
+    "kana": "いくちゅう",
+    "pinyin": "Yuzhong"
+  },
+  {
+    "code": "KI27",
+    "meridian": "KI",
+    "number": 27,
+    "nameJa": "兪府",
+    "kana": "ゆふ",
+    "pinyin": "Shufu"
+  },
+  {
+    "code": "PC1",
+    "meridian": "PC",
+    "number": 1,
+    "nameJa": "天池",
+    "kana": "てんち",
+    "pinyin": "Tianchi"
+  },
+  {
+    "code": "PC2",
+    "meridian": "PC",
+    "number": 2,
+    "nameJa": "天泉",
+    "kana": "てんせん",
+    "pinyin": "Tianquan"
+  },
+  {
+    "code": "PC3",
+    "meridian": "PC",
+    "number": 3,
+    "nameJa": "曲沢",
+    "kana": "きょくたく",
+    "pinyin": "Quze"
+  },
+  {
+    "code": "PC4",
+    "meridian": "PC",
+    "number": 4,
+    "nameJa": "郄門",
+    "kana": "げきもん",
+    "pinyin": "Ximen"
+  },
+  {
+    "code": "PC5",
+    "meridian": "PC",
+    "number": 5,
+    "nameJa": "間使",
+    "kana": "かんし",
+    "pinyin": "Jianshi"
+  },
+  {
+    "code": "PC6",
+    "meridian": "PC",
+    "number": 6,
+    "nameJa": "内関",
+    "kana": "ないかん",
+    "pinyin": "Neiguan"
+  },
+  {
+    "code": "PC7",
+    "meridian": "PC",
+    "number": 7,
+    "nameJa": "大陵",
+    "kana": "だいりょう",
+    "pinyin": "Daling"
+  },
+  {
+    "code": "PC8",
+    "meridian": "PC",
+    "number": 8,
+    "nameJa": "労宮",
+    "kana": "ろうきゅう",
+    "pinyin": "Laogong"
+  },
+  {
+    "code": "PC9",
+    "meridian": "PC",
+    "number": 9,
+    "nameJa": "中衝",
+    "kana": "ちゅうしょう",
+    "pinyin": "Zhongchong"
+  },
+  {
+    "code": "TE1",
+    "meridian": "TE",
+    "number": 1,
+    "nameJa": "関衝",
+    "kana": "かんしょう",
+    "pinyin": "Guanchong"
+  },
+  {
+    "code": "TE2",
+    "meridian": "TE",
+    "number": 2,
+    "nameJa": "液門",
+    "kana": "えきもん",
+    "pinyin": "Yemen"
+  },
+  {
+    "code": "TE3",
+    "meridian": "TE",
+    "number": 3,
+    "nameJa": "中渚",
+    "kana": "ちゅうしょ",
+    "pinyin": "Zhongzhu"
+  },
+  {
+    "code": "TE4",
+    "meridian": "TE",
+    "number": 4,
+    "nameJa": "陽池",
+    "kana": "ようち",
+    "pinyin": "Yangchi"
+  },
+  {
+    "code": "TE5",
+    "meridian": "TE",
+    "number": 5,
+    "nameJa": "外関",
+    "kana": "がいかん",
+    "pinyin": "Waiguan"
+  },
+  {
+    "code": "TE6",
+    "meridian": "TE",
+    "number": 6,
+    "nameJa": "支溝",
+    "kana": "しこう",
+    "pinyin": "Zhigou"
+  },
+  {
+    "code": "TE7",
+    "meridian": "TE",
+    "number": 7,
+    "nameJa": "会宗",
+    "kana": "えそう",
+    "pinyin": "Huizong"
+  },
+  {
+    "code": "TE8",
+    "meridian": "TE",
+    "number": 8,
+    "nameJa": "三陽絡",
+    "kana": "さんようらく",
+    "pinyin": "Sanyangluo"
+  },
+  {
+    "code": "TE9",
+    "meridian": "TE",
+    "number": 9,
+    "nameJa": "四瀆",
+    "kana": "しとく",
+    "pinyin": "Sidu"
+  },
+  {
+    "code": "TE10",
+    "meridian": "TE",
+    "number": 10,
+    "nameJa": "天井",
+    "kana": "てんせい",
+    "pinyin": "Tianjing"
+  },
+  {
+    "code": "TE11",
+    "meridian": "TE",
+    "number": 11,
+    "nameJa": "清冷淵",
+    "kana": "せいれいえん",
+    "pinyin": "Qinglengyuan"
+  },
+  {
+    "code": "TE12",
+    "meridian": "TE",
+    "number": 12,
+    "nameJa": "消濼",
+    "kana": "しょうれき",
+    "pinyin": "Xiaoluo"
+  },
+  {
+    "code": "TE13",
+    "meridian": "TE",
+    "number": 13,
+    "nameJa": "臑会",
+    "kana": "じゅえ",
+    "pinyin": "Naohui"
+  },
+  {
+    "code": "TE14",
+    "meridian": "TE",
+    "number": 14,
+    "nameJa": "肩髎",
+    "kana": "けんりょう",
+    "pinyin": "Jianliao"
+  },
+  {
+    "code": "TE15",
+    "meridian": "TE",
+    "number": 15,
+    "nameJa": "天髎",
+    "kana": "てんりょう",
+    "pinyin": "Tianliao"
+  },
+  {
+    "code": "TE16",
+    "meridian": "TE",
+    "number": 16,
+    "nameJa": "天牖",
+    "kana": "てんゆう",
+    "pinyin": "Tianyou"
+  },
+  {
+    "code": "TE17",
+    "meridian": "TE",
+    "number": 17,
+    "nameJa": "翳風",
+    "kana": "えいふう",
+    "pinyin": "Yifeng"
+  },
+  {
+    "code": "TE18",
+    "meridian": "TE",
+    "number": 18,
+    "nameJa": "瘈脈",
+    "kana": "けいみゃく",
+    "pinyin": "Chimai"
+  },
+  {
+    "code": "TE19",
+    "meridian": "TE",
+    "number": 19,
+    "nameJa": "顱息",
+    "kana": "ろそく",
+    "pinyin": "Luxi"
+  },
+  {
+    "code": "TE20",
+    "meridian": "TE",
+    "number": 20,
+    "nameJa": "角孫",
+    "kana": "かくそん",
+    "pinyin": "Jiaosun"
+  },
+  {
+    "code": "TE21",
+    "meridian": "TE",
+    "number": 21,
+    "nameJa": "耳門",
+    "kana": "じもん",
+    "pinyin": "Ermen"
+  },
+  {
+    "code": "TE22",
+    "meridian": "TE",
+    "number": 22,
+    "nameJa": "和髎",
+    "kana": "わりょう",
+    "pinyin": "Erheliao"
+  },
+  {
+    "code": "TE23",
+    "meridian": "TE",
+    "number": 23,
+    "nameJa": "糸竹空",
+    "kana": "しちくくう",
+    "pinyin": "Sizhukong"
+  },
+  {
+    "code": "GB1",
+    "meridian": "GB",
+    "number": 1,
+    "nameJa": "瞳子髎",
+    "kana": "どうしりょう",
+    "pinyin": "Tongziliao"
+  },
+  {
+    "code": "GB2",
+    "meridian": "GB",
+    "number": 2,
+    "nameJa": "聴会",
+    "kana": "ちょうえ",
+    "pinyin": "Tinghui"
+  },
+  {
+    "code": "GB3",
+    "meridian": "GB",
+    "number": 3,
+    "nameJa": "上関",
+    "kana": "じょうかん",
+    "pinyin": "Shangguan"
+  },
+  {
+    "code": "GB4",
+    "meridian": "GB",
+    "number": 4,
+    "nameJa": "頷厭",
+    "kana": "がんえん",
+    "pinyin": "Hanyan"
+  },
+  {
+    "code": "GB5",
+    "meridian": "GB",
+    "number": 5,
+    "nameJa": "懸顱",
+    "kana": "けんろ",
+    "pinyin": "Xuanlu"
+  },
+  {
+    "code": "GB6",
+    "meridian": "GB",
+    "number": 6,
+    "nameJa": "懸厘",
+    "kana": "けんりん",
+    "pinyin": "Xuanli"
+  },
+  {
+    "code": "GB7",
+    "meridian": "GB",
+    "number": 7,
+    "nameJa": "曲鬢",
+    "kana": "きょくびん",
+    "pinyin": "Qubin"
+  },
+  {
+    "code": "GB8",
+    "meridian": "GB",
+    "number": 8,
+    "nameJa": "率谷",
+    "kana": "そっこく",
+    "pinyin": "Shuaigu"
+  },
+  {
+    "code": "GB9",
+    "meridian": "GB",
+    "number": 9,
+    "nameJa": "天衝",
+    "kana": "てんしょう",
+    "pinyin": "Tianchong"
+  },
+  {
+    "code": "GB10",
+    "meridian": "GB",
+    "number": 10,
+    "nameJa": "浮白",
+    "kana": "ふはく",
+    "pinyin": "Fubai"
+  },
+  {
+    "code": "GB11",
+    "meridian": "GB",
+    "number": 11,
+    "nameJa": "頭竅陰",
+    "kana": "あたまきょういん",
+    "pinyin": "Touqiaoyin"
+  },
+  {
+    "code": "GB12",
+    "meridian": "GB",
+    "number": 12,
+    "nameJa": "完骨",
+    "kana": "かんこつ",
+    "pinyin": "Wangu"
+  },
+  {
+    "code": "GB13",
+    "meridian": "GB",
+    "number": 13,
+    "nameJa": "本神",
+    "kana": "ほんじん",
+    "pinyin": "Benshen"
+  },
+  {
+    "code": "GB14",
+    "meridian": "GB",
+    "number": 14,
+    "nameJa": "陽白",
+    "kana": "ようはく",
+    "pinyin": "Yangbai"
+  },
+  {
+    "code": "GB15",
+    "meridian": "GB",
+    "number": 15,
+    "nameJa": "頭臨泣",
+    "kana": "あたまのりんきゅう",
+    "pinyin": "Toulinqi"
+  },
+  {
+    "code": "GB16",
+    "meridian": "GB",
+    "number": 16,
+    "nameJa": "目窓",
+    "kana": "もくそう",
+    "pinyin": "Muchuang"
+  },
+  {
+    "code": "GB17",
+    "meridian": "GB",
+    "number": 17,
+    "nameJa": "正営",
+    "kana": "しょうえい",
+    "pinyin": "Zhengying"
+  },
+  {
+    "code": "GB18",
+    "meridian": "GB",
+    "number": 18,
+    "nameJa": "承霊",
+    "kana": "しょうれい",
+    "pinyin": "Chengling"
+  },
+  {
+    "code": "GB19",
+    "meridian": "GB",
+    "number": 19,
+    "nameJa": "脳空",
+    "kana": "のうくう",
+    "pinyin": "Naokong"
+  },
+  {
+    "code": "GB20",
+    "meridian": "GB",
+    "number": 20,
+    "nameJa": "風池",
+    "kana": "ふうち",
+    "pinyin": "Fengchi"
+  },
+  {
+    "code": "GB21",
+    "meridian": "GB",
+    "number": 21,
+    "nameJa": "肩井",
+    "kana": "けんせい",
+    "pinyin": "Jianjing"
+  },
+  {
+    "code": "GB22",
+    "meridian": "GB",
+    "number": 22,
+    "nameJa": "淵腋",
+    "kana": "えんえき",
+    "pinyin": "Yuanye"
+  },
+  {
+    "code": "GB23",
+    "meridian": "GB",
+    "number": 23,
+    "nameJa": "輒筋",
+    "kana": "ちょうきん",
+    "pinyin": "Zhejin"
+  },
+  {
+    "code": "GB24",
+    "meridian": "GB",
+    "number": 24,
+    "nameJa": "日月",
+    "kana": "じつげつ",
+    "pinyin": "Riyue"
+  },
+  {
+    "code": "GB25",
+    "meridian": "GB",
+    "number": 25,
+    "nameJa": "京門",
+    "kana": "けいもん",
+    "pinyin": "Jingmen"
+  },
+  {
+    "code": "GB26",
+    "meridian": "GB",
+    "number": 26,
+    "nameJa": "帯脈",
+    "kana": "たいみゃく",
+    "pinyin": "Daimai"
+  },
+  {
+    "code": "GB27",
+    "meridian": "GB",
+    "number": 27,
+    "nameJa": "五枢",
+    "kana": "ごすう",
+    "pinyin": "Wushu"
+  },
+  {
+    "code": "GB28",
+    "meridian": "GB",
+    "number": 28,
+    "nameJa": "維道",
+    "kana": "いどう",
+    "pinyin": "Weidao"
+  },
+  {
+    "code": "GB29",
+    "meridian": "GB",
+    "number": 29,
+    "nameJa": "居髎",
+    "kana": "きょりょう",
+    "pinyin": "Juliao"
+  },
+  {
+    "code": "GB30",
+    "meridian": "GB",
+    "number": 30,
+    "nameJa": "環跳",
+    "kana": "かんちょう",
+    "pinyin": "Huantiao"
+  },
+  {
+    "code": "GB31",
+    "meridian": "GB",
+    "number": 31,
+    "nameJa": "風市",
+    "kana": "ふうし",
+    "pinyin": "Fengshi"
+  },
+  {
+    "code": "GB32",
+    "meridian": "GB",
+    "number": 32,
+    "nameJa": "中涜",
+    "kana": "ちゅうとく",
+    "pinyin": "Zhongdu"
+  },
+  {
+    "code": "GB33",
+    "meridian": "GB",
+    "number": 33,
+    "nameJa": "膝陽関",
+    "kana": "ひざようかん",
+    "pinyin": "Xiyangguan"
+  },
+  {
+    "code": "GB34",
+    "meridian": "GB",
+    "number": 34,
+    "nameJa": "陽陵泉",
+    "kana": "ようりょうせん",
+    "pinyin": "Yanglingquan"
+  },
+  {
+    "code": "GB35",
+    "meridian": "GB",
+    "number": 35,
+    "nameJa": "陽交",
+    "kana": "ようこう",
+    "pinyin": "Yangjiao"
+  },
+  {
+    "code": "GB36",
+    "meridian": "GB",
+    "number": 36,
+    "nameJa": "外丘",
+    "kana": "がいきゅう",
+    "pinyin": "Waiqiu"
+  },
+  {
+    "code": "GB37",
+    "meridian": "GB",
+    "number": 37,
+    "nameJa": "光明",
+    "kana": "こうめい",
+    "pinyin": "Guangming"
+  },
+  {
+    "code": "GB38",
+    "meridian": "GB",
+    "number": 38,
+    "nameJa": "陽輔",
+    "kana": "ようほ",
+    "pinyin": "Yangfu"
+  },
+  {
+    "code": "GB39",
+    "meridian": "GB",
+    "number": 39,
+    "nameJa": "懸鐘",
+    "kana": "けんしょう",
+    "pinyin": "Xuanzhong"
+  },
+  {
+    "code": "GB40",
+    "meridian": "GB",
+    "number": 40,
+    "nameJa": "丘墟",
+    "kana": "きゅうきょ",
+    "pinyin": "Qiuxu"
+  },
+  {
+    "code": "GB41",
+    "meridian": "GB",
+    "number": 41,
+    "nameJa": "足臨泣",
+    "kana": "あしのりんきゅう",
+    "pinyin": "Zulinqi"
+  },
+  {
+    "code": "GB42",
+    "meridian": "GB",
+    "number": 42,
+    "nameJa": "地五会",
+    "kana": "ちごかい",
+    "pinyin": "Diwuhui"
+  },
+  {
+    "code": "GB43",
+    "meridian": "GB",
+    "number": 43,
+    "nameJa": "侠渓",
+    "kana": "きょうけい",
+    "pinyin": "Xiaxi"
+  },
+  {
+    "code": "GB44",
+    "meridian": "GB",
+    "number": 44,
+    "nameJa": "足竅陰",
+    "kana": "あしのきょういん",
+    "pinyin": "Zuqiaoyin"
+  },
+  {
+    "code": "LR1",
+    "meridian": "LR",
+    "number": 1,
+    "nameJa": "大敦",
+    "kana": "だいとん",
+    "pinyin": "Dadun"
+  },
+  {
+    "code": "LR2",
+    "meridian": "LR",
+    "number": 2,
+    "nameJa": "行間",
+    "kana": "こうかん",
+    "pinyin": "Xingjian"
+  },
+  {
+    "code": "LR3",
+    "meridian": "LR",
+    "number": 3,
+    "nameJa": "太衝",
+    "kana": "たいしょう",
+    "pinyin": "Taichong"
+  },
+  {
+    "code": "LR4",
+    "meridian": "LR",
+    "number": 4,
+    "nameJa": "中封",
+    "kana": "ちゅうほう",
+    "pinyin": "Zhongfeng"
+  },
+  {
+    "code": "LR5",
+    "meridian": "LR",
+    "number": 5,
+    "nameJa": "蠡溝",
+    "kana": "れいこう",
+    "pinyin": "Ligou"
+  },
+  {
+    "code": "LR6",
+    "meridian": "LR",
+    "number": 6,
+    "nameJa": "中都",
+    "kana": "ちゅうと",
+    "pinyin": "Zhongdu"
+  },
+  {
+    "code": "LR7",
+    "meridian": "LR",
+    "number": 7,
+    "nameJa": "膝関",
+    "kana": "しつかん",
+    "pinyin": "Xiguan"
+  },
+  {
+    "code": "LR8",
+    "meridian": "LR",
+    "number": 8,
+    "nameJa": "曲泉",
+    "kana": "きょくせん",
+    "pinyin": "Ququan"
+  },
+  {
+    "code": "LR9",
+    "meridian": "LR",
+    "number": 9,
+    "nameJa": "陰包",
+    "kana": "いんぽう",
+    "pinyin": "Yinbao"
+  },
+  {
+    "code": "LR10",
+    "meridian": "LR",
+    "number": 10,
+    "nameJa": "足五里",
+    "kana": "あしごり",
+    "pinyin": "Zuwuli"
+  },
+  {
+    "code": "LR11",
+    "meridian": "LR",
+    "number": 11,
+    "nameJa": "陰廉",
+    "kana": "いんれん",
+    "pinyin": "Yinlian"
+  },
+  {
+    "code": "LR12",
+    "meridian": "LR",
+    "number": 12,
+    "nameJa": "急脈",
+    "kana": "きゅうみゃく",
+    "pinyin": "Jimai"
+  },
+  {
+    "code": "LR13",
+    "meridian": "LR",
+    "number": 13,
+    "nameJa": "章門",
+    "kana": "しょうもん",
+    "pinyin": "Zhangmen"
+  },
+  {
+    "code": "LR14",
+    "meridian": "LR",
+    "number": 14,
+    "nameJa": "期門",
+    "kana": "きもん",
+    "pinyin": "Qimen"
+  },
+  {
+    "code": "GV1",
+    "meridian": "GV",
+    "number": 1,
+    "nameJa": "長強",
+    "kana": "ちょうきょう",
+    "pinyin": "Changqiang"
+  },
+  {
+    "code": "GV2",
+    "meridian": "GV",
+    "number": 2,
+    "nameJa": "腰兪",
+    "kana": "ようゆ",
+    "pinyin": "Yaoshu"
+  },
+  {
+    "code": "GV3",
+    "meridian": "GV",
+    "number": 3,
+    "nameJa": "腰陽関",
+    "kana": "こしようかん",
+    "pinyin": "Yaoyangguan"
+  },
+  {
+    "code": "GV4",
+    "meridian": "GV",
+    "number": 4,
+    "nameJa": "命門",
+    "kana": "めいもん",
+    "pinyin": "Mingmen"
+  },
+  {
+    "code": "GV5",
+    "meridian": "GV",
+    "number": 5,
+    "nameJa": "懸枢",
+    "kana": "けんすう",
+    "pinyin": "Xuanshu"
+  },
+  {
+    "code": "GV6",
+    "meridian": "GV",
+    "number": 6,
+    "nameJa": "脊中",
+    "kana": "せきちゅう",
+    "pinyin": "Jizhong"
+  },
+  {
+    "code": "GV7",
+    "meridian": "GV",
+    "number": 7,
+    "nameJa": "中枢",
+    "kana": "ちゅうすう",
+    "pinyin": "Zhongshu"
+  },
+  {
+    "code": "GV8",
+    "meridian": "GV",
+    "number": 8,
+    "nameJa": "筋縮",
+    "kana": "きんしゅく",
+    "pinyin": "Jinsuo"
+  },
+  {
+    "code": "GV9",
+    "meridian": "GV",
+    "number": 9,
+    "nameJa": "至陽",
+    "kana": "しよう",
+    "pinyin": "Zhiyang"
+  },
+  {
+    "code": "GV10",
+    "meridian": "GV",
+    "number": 10,
+    "nameJa": "霊台",
+    "kana": "れいだい",
+    "pinyin": "Lingtai"
+  },
+  {
+    "code": "GV11",
+    "meridian": "GV",
+    "number": 11,
+    "nameJa": "神道",
+    "kana": "しんどう",
+    "pinyin": "Shendao"
+  },
+  {
+    "code": "GV12",
+    "meridian": "GV",
+    "number": 12,
+    "nameJa": "身柱",
+    "kana": "しんちゅう",
+    "pinyin": "Shenzhu"
+  },
+  {
+    "code": "GV13",
+    "meridian": "GV",
+    "number": 13,
+    "nameJa": "陶道",
+    "kana": "とうどう",
+    "pinyin": "Taodao"
+  },
+  {
+    "code": "GV14",
+    "meridian": "GV",
+    "number": 14,
+    "nameJa": "大椎",
+    "kana": "だいつい",
+    "pinyin": "Dazhui"
+  },
+  {
+    "code": "GV15",
+    "meridian": "GV",
+    "number": 15,
+    "nameJa": "瘂門",
+    "kana": "あもん",
+    "pinyin": "Yamen"
+  },
+  {
+    "code": "GV16",
+    "meridian": "GV",
+    "number": 16,
+    "nameJa": "風府",
+    "kana": "ふうふ",
+    "pinyin": "Fengfu"
+  },
+  {
+    "code": "GV17",
+    "meridian": "GV",
+    "number": 17,
+    "nameJa": "脳戸",
+    "kana": "のうこ",
+    "pinyin": "Naohu"
+  },
+  {
+    "code": "GV18",
+    "meridian": "GV",
+    "number": 18,
+    "nameJa": "強間",
+    "kana": "きょうかん",
+    "pinyin": "Qiangjian"
+  },
+  {
+    "code": "GV19",
+    "meridian": "GV",
+    "number": 19,
+    "nameJa": "後頂",
+    "kana": "ごちょう",
+    "pinyin": "Houding"
+  },
+  {
+    "code": "GV20",
+    "meridian": "GV",
+    "number": 20,
+    "nameJa": "百会",
+    "kana": "ひゃくえ",
+    "pinyin": "Baihui"
+  },
+  {
+    "code": "GV21",
+    "meridian": "GV",
+    "number": 21,
+    "nameJa": "前頂",
+    "kana": "ぜんちょう",
+    "pinyin": "Qianding"
+  },
+  {
+    "code": "GV22",
+    "meridian": "GV",
+    "number": 22,
+    "nameJa": "顖会",
+    "kana": "しんえ",
+    "pinyin": "Xinhui"
+  },
+  {
+    "code": "GV23",
+    "meridian": "GV",
+    "number": 23,
+    "nameJa": "上星",
+    "kana": "じょうせい",
+    "pinyin": "Shangxing"
+  },
+  {
+    "code": "GV24",
+    "meridian": "GV",
+    "number": 24,
+    "nameJa": "神庭",
+    "kana": "しんてい",
+    "pinyin": "Shenting"
+  },
+  {
+    "code": "GV25",
+    "meridian": "GV",
+    "number": 25,
+    "nameJa": "素髎",
+    "kana": "そりょう",
+    "pinyin": "Suliao"
+  },
+  {
+    "code": "GV26",
+    "meridian": "GV",
+    "number": 26,
+    "nameJa": "水溝",
+    "kana": "すいこう",
+    "pinyin": "Shuigou"
+  },
+  {
+    "code": "GV27",
+    "meridian": "GV",
+    "number": 27,
+    "nameJa": "兌端",
+    "kana": "だたん",
+    "pinyin": "Duiduan"
+  },
+  {
+    "code": "GV28",
+    "meridian": "GV",
+    "number": 28,
+    "nameJa": "齦交",
+    "kana": "ぎんこう",
+    "pinyin": "Yinjiao"
+  },
+  {
+    "code": "CV1",
+    "meridian": "CV",
+    "number": 1,
+    "nameJa": "会陰",
+    "kana": "えいん",
+    "pinyin": "Huiyin"
+  },
+  {
+    "code": "CV2",
+    "meridian": "CV",
+    "number": 2,
+    "nameJa": "曲骨",
+    "kana": "きょっこつ",
+    "pinyin": "Qugu"
+  },
+  {
+    "code": "CV3",
+    "meridian": "CV",
+    "number": 3,
+    "nameJa": "中極",
+    "kana": "ちゅうきょく",
+    "pinyin": "Zhongji"
+  },
+  {
+    "code": "CV4",
+    "meridian": "CV",
+    "number": 4,
+    "nameJa": "関元",
+    "kana": "かんげん",
+    "pinyin": "Guanyuan"
+  },
+  {
+    "code": "CV5",
+    "meridian": "CV",
+    "number": 5,
+    "nameJa": "石門",
+    "kana": "せきもん",
+    "pinyin": "Shimen"
+  },
+  {
+    "code": "CV6",
+    "meridian": "CV",
+    "number": 6,
+    "nameJa": "気海",
+    "kana": "きかい",
+    "pinyin": "Qihai"
+  },
+  {
+    "code": "CV7",
+    "meridian": "CV",
+    "number": 7,
+    "nameJa": "陰交",
+    "kana": "いんこう",
+    "pinyin": "Yinjiao"
+  },
+  {
+    "code": "CV8",
+    "meridian": "CV",
+    "number": 8,
+    "nameJa": "神闕",
+    "kana": "しんけつ",
+    "pinyin": "Shenque"
+  },
+  {
+    "code": "CV9",
+    "meridian": "CV",
+    "number": 9,
+    "nameJa": "水分",
+    "kana": "すいぶん",
+    "pinyin": "Shuifen"
+  },
+  {
+    "code": "CV10",
+    "meridian": "CV",
+    "number": 10,
+    "nameJa": "下脘",
+    "kana": "げかん",
+    "pinyin": "Xiawan"
+  },
+  {
+    "code": "CV11",
+    "meridian": "CV",
+    "number": 11,
+    "nameJa": "建里",
+    "kana": "けんり",
+    "pinyin": "Jianli"
+  },
+  {
+    "code": "CV12",
+    "meridian": "CV",
+    "number": 12,
+    "nameJa": "中脘",
+    "kana": "ちゅうかん",
+    "pinyin": "Zhongwan"
+  },
+  {
+    "code": "CV13",
+    "meridian": "CV",
+    "number": 13,
+    "nameJa": "上脘",
+    "kana": "じょうかん",
+    "pinyin": "Shangwan"
+  },
+  {
+    "code": "CV14",
+    "meridian": "CV",
+    "number": 14,
+    "nameJa": "巨闕",
+    "kana": "こけつ",
+    "pinyin": "Juque"
+  },
+  {
+    "code": "CV15",
+    "meridian": "CV",
+    "number": 15,
+    "nameJa": "鳩尾",
+    "kana": "きゅうび",
+    "pinyin": "Jiuwei"
+  },
+  {
+    "code": "CV16",
+    "meridian": "CV",
+    "number": 16,
+    "nameJa": "中庭",
+    "kana": "ちゅうてい",
+    "pinyin": "Zhongting"
+  },
+  {
+    "code": "CV17",
+    "meridian": "CV",
+    "number": 17,
+    "nameJa": "膻中",
+    "kana": "だんちゅう",
+    "pinyin": "Danzhong"
+  },
+  {
+    "code": "CV18",
+    "meridian": "CV",
+    "number": 18,
+    "nameJa": "玉堂",
+    "kana": "ぎょくどう",
+    "pinyin": "Yutang"
+  },
+  {
+    "code": "CV19",
+    "meridian": "CV",
+    "number": 19,
+    "nameJa": "紫宮",
+    "kana": "しきゅう",
+    "pinyin": "Zigong"
+  },
+  {
+    "code": "CV20",
+    "meridian": "CV",
+    "number": 20,
+    "nameJa": "華蓋",
+    "kana": "かがい",
+    "pinyin": "Huagai"
+  },
+  {
+    "code": "CV21",
+    "meridian": "CV",
+    "number": 21,
+    "nameJa": "璇璣",
+    "kana": "せんき",
+    "pinyin": "Xuanji"
+  },
+  {
+    "code": "CV22",
+    "meridian": "CV",
+    "number": 22,
+    "nameJa": "天突",
+    "kana": "てんとつ",
+    "pinyin": "Tiantu"
+  },
+  {
+    "code": "CV23",
+    "meridian": "CV",
+    "number": 23,
+    "nameJa": "廉泉",
+    "kana": "れんせん",
+    "pinyin": "Lianquan"
+  },
+  {
+    "code": "CV24",
+    "meridian": "CV",
+    "number": 24,
+    "nameJa": "承漿",
+    "kana": "しょうしょう",
+    "pinyin": "Chengjiang"
+  }
+]
