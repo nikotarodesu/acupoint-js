@@ -30,3 +30,12 @@ export function getPoint(code: string): Acupoint | undefined;
 export function listPoints(opts?: QueryOptions): Acupoint[];
 export function lookup(query: string, opts?: QueryOptions): Acupoint[];
 export function search(query: string, opts?: QueryOptions): Acupoint[];
+export type PointResolution =
+  | { status: 'match'; point: Acupoint }
+  | { status: 'ambiguous'; candidates: Acupoint[] }
+  | { status: 'not-found' };
+export type CodeResolution =
+  | { input: unknown; status: 'match'; point: Acupoint }
+  | { input: unknown; status: 'not-found' };
+export function resolvePoint(query: string, opts?: Pick<QueryOptions, 'meridian'>): PointResolution;
+export function resolveCodes(inputs: readonly unknown[]): CodeResolution[];

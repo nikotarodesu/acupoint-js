@@ -1,9 +1,10 @@
 {
   "name": "@nikotarodesu/acupoint-js",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Dependency-free multilingual acupuncture point nomenclature and code lookup for developers",
   "type": "module",
   "license": "MIT",
+  "publishConfig": { "access": "public" },
   "author": "nikotarodesu",
   "engines": { "node": ">=18" },
   "exports": {
@@ -12,7 +13,7 @@
   },
   "types": "./src/index.d.ts",
   "bin": { "acupoint": "./bin/acupoint.js" },
-  "files": ["src/", "data/", "bin/", "README.md", "README.ja.md", "LICENSE", "DATA_SOURCES.md", "CHANGELOG.md"],
+  "files": ["src/", "data/", "bin/", "README.md", "README.ja.md", "LICENSE", "DATA_SOURCES.md", "CHANGELOG.md", "examples/integration.md"],
   "scripts": {
     "test": "node --test",
     "check": "node scripts/generate-json.js --check && npm test",

@@ -15,7 +15,7 @@ npm install github:nikotarodesu/acupoint-js
 ```
 
 ```js
-import { getPoint, normalizeCode, lookup, search, listPoints } from '@nikotarodesu/acupoint-js';
+import { getPoint, normalizeCode, lookup, search, listPoints, resolvePoint, resolveCodes } from '@nikotarodesu/acupoint-js';
 
 getPoint('LI4'); // 合谷
 normalizeCode('SJ5'); // TE5
@@ -24,6 +24,9 @@ search('ゴウコク'); // 合谷
 search('hé gǔ'); // 合谷
 lookup('内関'); // PC6 の配列
 listPoints({ meridian: 'LU' }); // 肺経11穴
+resolvePoint('Futu'); // LI18 と ST32 の候補（曖昧）
+resolvePoint('Futu', { meridian: 'ST' }); // ST32 に一意に解決
+resolveCodes(['SJ5', 'LU12']); // TE5、範囲外
 ```
 
 ## 特徴
@@ -31,6 +34,7 @@ listPoints({ meridian: 'LU' }); // 肺経11穴
 - 正式コードの検証と、限定的な互換表記の変換（SJ・TB・TH → TE など）
 - 日本語・かな・ピンインで検索、完全一致と部分一致の区別
 - 経脈フィルター、結果件数指定
+- 曖昧な名前を明示する完全一致解決、一括コード検証（[導入例](examples/integration.md)）
 - TypeScript型定義、JSONデータ、CLI、ブラウザサンプル
 - 通信不要・実行時依存ゼロ
 

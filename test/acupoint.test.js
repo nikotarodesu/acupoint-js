@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {spawnSync} from 'node:child_process';
-import {count,meridians,getMeridian,normalizeCode,getPoint,listPoints,lookup,search} from '../src/index.js';
+import {count,meridians,getMeridian,normalizeCode,getPoint,listPoints,lookup,search,resolvePoint,resolveCodes} from '../src/index.js';
 
 const expected = {LU:11,LI:20,ST:45,SP:21,HT:9,SI:19,BL:67,KI:27,PC:9,TE:23,GB:44,LR:14,GV:28,CV:24};
 test('exactly 361 unique points in 14 meridians, no gaps',()=>{
@@ -94,4 +94,31 @@ test('CLI JSON, not-found status and invalid arguments',()=>{
   const matches=run('search','内関');assert.equal(JSON.parse(matches.stdout)[0].code,'PC6');
   assert.equal(run('get','LR99').status,1);
   assert.equal(run('list','ZZ').status,2);
+});
+
+test('resolvePoint exposes ambiguity rather than guessing',()=>{
+  assert.deepEqual(resolvePoint('Futu').candidates.map(p=>p.code), ['LI18','ST32']);
+  assert.equal(resolvePoint('Futu').status,'ambiguous');
+  assert.equal(resolvePoint('Futu',{meridian:'ST'}).point.code,'ST32');
+  assert.equal(resolvePoint('SJ5').point.code,'TE5');
+  for(const query of ['Fut','LU','LU12','',null]) assert.deepEqual(resolvePoint(query),{status:'not-found'});
+  assert.throws(()=>resolvePoint('Futu',{limit:1}),TypeError);
+  for(const p of listPoints()) assert.equal(resolvePoint(p.code).point,p);
+});
+test('batch validation preserves inputs, order, duplicates and invalid entries',()=>{
+  const input=['SJ5','ＬＩ－４','LU12','SJ5',null,42,''];
+  const result=resolveCodes(input);
+  assert.deepEqual(result.map(r=>r.input),input);
+  assert.deepEqual(result.map(r=>r.status),['match','match','not-found','match','not-found','not-found','not-found']);
+  assert.deepEqual(result.filter(r=>r.status==='match').map(r=>r.point.code),['TE5','LI4','TE5']);
+  assert.deepEqual(resolveCodes([]),[]);
+  assert.deepEqual(resolveCodes(Array(1)),[{input:undefined,status:'not-found'}]);
+  assert.throws(()=>resolveCodes('LU1'),TypeError);
+});
+test('CLI resolve and batch validation return explicit statuses',()=>{
+  const run=(...args)=>spawnSync(process.execPath,[new URL('../bin/acupoint.js',import.meta.url).pathname,...args],{encoding:'utf8'});
+  const unique=run('resolve','内関'); assert.equal(unique.status,0); assert.equal(JSON.parse(unique.stdout).point.code,'PC6');
+  const ambiguous=run('resolve','Futu'); assert.equal(ambiguous.status,1); assert.equal(JSON.parse(ambiguous.stdout).status,'ambiguous');
+  const mixed=run('validate','SJ5','LU12'); assert.equal(mixed.status,1); assert.deepEqual(JSON.parse(mixed.stdout).map(r=>r.status),['match','not-found']);
+  assert.equal(run('validate','SJ5','LI4').status,0);
 });

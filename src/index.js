@@ -103,4 +103,27 @@ export function search(query, opts = {}) {
   }
   return hits.sort((a,b) => a.rank-b.rank || a.i-b.i).slice(0, limit).map(hit => hit.point);
 }
+/**
+ * Resolve exact identifiers or names without hiding ambiguous matches.
+ * Unlike search(), this never chooses a candidate from a partial match.
+ */
+export function resolvePoint(query, opts = {}) {
+  const {channel} = options(opts);
+  if ('limit' in opts) throw new TypeError('resolvePoint does not accept limit');
+  const matches = lookup(query, channel ? {meridian: channel.code} : {});
+  if (matches.length === 1) return {status: 'match', point: matches[0]};
+  if (matches.length > 1) return {status: 'ambiguous', candidates: matches};
+  return {status: 'not-found'};
+}
+/**
+ * Validate a list of codes in order. Duplicate inputs remain separate and
+ * invalid inputs are reported rather than dropped or guessed.
+ */
+export function resolveCodes(inputs) {
+  if (!Array.isArray(inputs)) throw new TypeError('inputs must be an array');
+  return Array.from(inputs, input => {
+    const point = getPoint(input);
+    return point ? {input, status: 'match', point} : {input, status: 'not-found'};
+  });
+}
 export const count = points.length;
