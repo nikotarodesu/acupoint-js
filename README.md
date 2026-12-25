@@ -102,8 +102,11 @@ Instead of replacing your own content, validate identifiers at import boundaries
 
 ```sh
 npm run check
+npm run check:package
 npm pack
 ```
+
+The package check installs the actual tarball into a temporary consumer project offline and checks public ESM and JSON exports, declaration file presence, and the installed CLI. CI runs both checks on Node.js 18, 20, 22, and 24.
 
 Tests cover all 361 point IDs and their name round trips, channel ranges, Unicode search, aliases, out-of-range inputs, JSON consistency, immutability, and CLI behavior. No network is needed. Individual name transcriptions remain open to documented correction; see data provenance.
 
