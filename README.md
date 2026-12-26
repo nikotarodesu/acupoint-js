@@ -103,12 +103,15 @@ Instead of replacing your own content, validate identifiers at import boundaries
 ```sh
 npm run check
 npm run check:package
+# Optional, install the pinned development compiler first:
+npm ci --prefix scripts/typecheck
+npm run check:package -- --types
 npm pack
 ```
 
-The package check installs the actual tarball into a temporary consumer project offline and checks public ESM and JSON exports, declaration file presence, and the installed CLI. CI runs both checks on Node.js 18, 20, 22, and 24.
+The package check installs the actual tarball into a temporary consumer project offline and checks public ESM and JSON exports, declaration file presence, and the installed CLI. With `--types`, it also compiles a strict TypeScript consumer against the installed package using both NodeNext and Bundler module resolution, covering public exports, result discrimination, invalid argument types and immutable records. CI runs the full checks on Node.js 18, 20, 22, and 24. The compiler is isolated in a private development-only tooling directory; neither the distributed package nor a normal GitHub install gains a dependency.
 
-Tests cover all 361 point IDs and their name round trips, channel ranges, Unicode search, aliases, out-of-range inputs, JSON consistency, immutability, and CLI behavior. No network is needed. Individual name transcriptions remain open to documented correction; see data provenance.
+Tests cover all 361 point IDs and their name round trips, channel ranges, Unicode search, aliases, out-of-range inputs, JSON consistency, immutability, and CLI behavior. The source tests and the ordinary package smoke check need no network. The optional compiler check can run offline after `npm ci --prefix scripts/typecheck`. Individual name transcriptions remain open to documented correction; see data provenance.
 
 ## Contributing and license
 
