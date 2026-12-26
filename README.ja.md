@@ -1,6 +1,6 @@
 # Acupoint JS
 
-経穴の識別・検索・データ連携を目的とする、依存パッケージ不要の JavaScript ライブラリ。14経脈361経穴のコード、日本語名、かな、ピンインを収録しています。
+経穴の識別・検索・データ連携を目的とする、実行時の依存パッケージ不要の JavaScript ライブラリ。14経脈361経穴のコード、日本語名、かな、ピンインを収録しています。
 
 [English README](README.md) · [データ出典](DATA_SOURCES.md)
 
@@ -40,4 +40,4 @@ resolveCodes(['SJ5', 'LU12']); // TE5、範囲外
 
 表記の正確性に関する指摘は出典を添えてIssueからお知らせください。361件の構造検証と検索テストは実施済みですが、各名称の独立した全件照合は未実施です。
 
-`npm run check` でローカル検証できます。`npm run check:package` では実際のnpm配布用tarballを一時プロジェクトへオフライン導入し、公開ESM・JSONのエクスポート、型定義ファイルの同梱、CLIを確認します。ライセンスはMITで、別プロジェクトであるはり太郎のサイトや有料教材には適用されません。
+`npm run check` でローカル検証できます。`npm run check:package` では実際のnpm配布用tarballを一時プロジェクトへオフライン導入し、公開ESM・JSONのエクスポート、型定義ファイルの同梱、CLIを確認します。開発用の `npm ci --prefix scripts/typecheck` 実行後に `npm run check:package -- --types` を実行すれば、実際にインストールしたパッケージに対するNodeNext・Bundler両方式の厳密なTypeScript型チェックもできます。実行時依存は引き続きゼロです。ライセンスはMITで、別プロジェクトであるはり太郎のサイトや有料教材には適用されません。

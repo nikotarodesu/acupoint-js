@@ -1,7 +1,7 @@
 // Install the actual npm tarball in an isolated, dependency-free consumer.
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { mkdtempSync, writeFileSync, readFileSync, rmSync, existsSync } from 'node:fs';
+import { mkdtempSync, writeFileSync, readFileSync, rmSync, existsSync, copyFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -10,6 +10,7 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const manifest = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
 const npmCli = process.env.npm_execpath;
 if (!npmCli) throw new Error('Run this check through npm run check:package');
+const typeCheck = process.argv.slice(2).includes('--types');
 const workspace = mkdtempSync(join(tmpdir(), 'acupoint-js-package-'));
 function run(args, cwd, expectedStatus = 0) {
   const result = spawnSync(process.execPath, args, {
@@ -68,6 +69,16 @@ assert.equal(resolvePoint('Futu').status,'ambiguous');
 assert.deepEqual(resolveCodes(['SJ5','LU12']).map(r=>r.status),['match','not-found']);
 `);
   run(['consumer.mjs'], workspace);
+  if (typeCheck) {
+    const compiler = join(root, 'scripts', 'typecheck', 'node_modules', 'typescript', 'bin', 'tsc');
+    assert.ok(existsSync(compiler), 'Install the pinned compiler with npm ci --prefix scripts/typecheck first');
+    copyFileSync(join(root, 'scripts', 'fixtures', 'package-types.ts'), join(workspace, 'consumer.ts'));
+    run([compiler, '--strict', '--noEmit', '--module', 'NodeNext', '--moduleResolution',
+      'NodeNext', '--target', 'ES2022', 'consumer.ts'], workspace);
+    run([compiler, '--strict', '--noEmit', '--module', 'ESNext', '--moduleResolution',
+      'Bundler', '--target', 'ES2022', 'consumer.ts'], workspace);
+    console.log('Installed package TypeScript NodeNext and Bundler type checks passed.');
+  }
   // Check the shim exists before invoking npm exec; never fall back to another package.
   const bin = join(workspace, 'node_modules', '.bin', process.platform === 'win32' ? 'acupoint.cmd' : 'acupoint');
   assert.ok(existsSync(bin), 'Missing installed CLI shim');
