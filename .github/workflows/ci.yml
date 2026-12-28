@@ -10,8 +10,14 @@ jobs:
     strategy:
       matrix:
         node: [18, 20, 22, 24]
+    # A space in the checkout path catches URL/path conversion regressions.
+    defaults:
+      run:
+        working-directory: acupoint js
     steps:
       - uses: actions/checkout@v4
+        with:
+          path: acupoint js
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node }}
